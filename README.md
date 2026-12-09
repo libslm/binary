@@ -125,13 +125,13 @@ Call a factory to create a value normalized to its width.
 import { byte, word, dword } from "@libslm/binary";
 
 const a: byte = byte(300);
-console.info(a); // 44
+console.info(a); // 44 (0x2C)
 
 const b: word = word(0x12345);
 console.info(b); // 9029 (0x2345)
 
 const c: dword = dword(0xDEADBEEF);
-console.info(c); // 3735928559
+console.info(c); // 3735928559 (0xDEADBEEF)
 ```
 
 Because the runtime representation is a primitive number, values can be used directly in arithmetic expressions. However, ordinary arithmetic does not preserve the branded type at compile time.
@@ -148,9 +148,9 @@ const value = byte(0b00001010);
 console.info(byte.get(value, 1));      // 1
 console.info(byte.get(value, 0));      // 0
 
-console.info(byte.set(value, 0));      // 11
-console.info(byte.clear(value, 1));    // 8
-console.info(byte.toggle(value, 0));   // 11
+console.info(byte.set(value, 0));      // 11 (0b00001011)
+console.info(byte.clear(value, 1));    // 8  (0b00001000)
+console.info(byte.toggle(value, 0));   // 11 (0b00001011)
 ```
 
 The bit-manipulation methods are:
@@ -222,7 +222,7 @@ const value = byte(0xCA);
 console.info(byte.toBinaryString(value)); // "11001010"
 console.info(byte.toHexString(value));    // "CA"
 
-console.info(byte.toBinaryString(value, { prefix: true })); // "b11001010"
+console.info(byte.toBinaryString(value, { prefix: true })); // "0b11001010"
 console.info(byte.toHexString(value, { prefix: true }));    // "0xCA"
 ```
 
@@ -264,8 +264,8 @@ console.info(word.toBytes(value)); // [18, 52]
 console.info(word.toBytes(value, "big-endian")); // [18, 52]
 console.info(word.toBytes(value, "little-endian")); // [52, 18]
 
-console.info(word.fromBytes([0x12, 0x34])); // 4660
-console.info(word.fromBytes([0x34, 0x12], "little-endian")); // 4660
+console.info(word.fromBytes([0x12, 0x34])); // 4660 (0x1234)
+console.info(word.fromBytes([0x34, 0x12], "little-endian")); // 4660 (0x1234)
 ```
 
 The byte arrays contain ordinary JavaScript numbers from 0 to 255.
