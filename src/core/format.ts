@@ -21,7 +21,7 @@ export interface FormatOptions {
 export function toBinaryString(value: number, width: number, options: FormatOptions = {}): string {
     const binary = normalize(value, width).toString(2).padStart(width, "0");
 
-    return options.prefix ? `b${binary}` : binary;
+    return options.prefix ? `0b${binary}` : binary;
 }
 
 /**
