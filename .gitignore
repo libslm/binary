@@ -6,6 +6,3 @@ dist/
 
 # package-lock.json
 package-lock.json
-
-# Generated types
-src/types/generated/
