@@ -16,7 +16,7 @@ export interface FormatOptions {
  * @param value - Value to format.
  * @param width - Bit width of the value and resulting string.
  * @param options - Formatting options.
- * @returns The binary string, optionally prefixed with `b`.
+ * @returns The binary string, optionally prefixed with `0b`.
  */
 export function toBinaryString(value: number, width: number, options: FormatOptions = {}): string {
     const binary = normalize(value, width).toString(2).padStart(width, "0");
