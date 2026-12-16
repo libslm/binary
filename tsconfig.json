@@ -14,10 +14,6 @@
         "skipLibCheck": false,
         "sourceMap": false,
         "isolatedModules": true,
-        "types": [
-            "node",
-            "jest"
-        ],
     },
     "include": [
         "src"
