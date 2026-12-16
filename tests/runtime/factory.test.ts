@@ -1,3 +1,4 @@
+import { describe, expect, test } from '@jest/globals';
 import { bit, nibble, byte, word, dword } from "../../src/index.ts";
 
 describe.each([

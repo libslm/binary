@@ -1,3 +1,4 @@
+import { describe, expect, test } from '@jest/globals';
 import { byte, dword } from "../../src/index.ts";
 
 describe("byte bitwise operations", () => {

@@ -1,3 +1,4 @@
+import { describe, expect, test } from '@jest/globals';
 import { dword } from '../../src/index.ts';
 
 describe('Dword boundaries', () => {
