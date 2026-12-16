@@ -1,0 +1,56 @@
+name: Publish
+run-name: Publish @libslm/binary
+
+on:
+  release:
+    types: 
+      - published
+
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish package to npm
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org/
+          package-manager-cache: false
+
+      - name: Show versions
+        run: |
+          node --version
+          npm --version
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build package
+        run: npm run build
+
+      - name: Test package
+        run: npm test
+
+      - name: Verify package
+        run: npm publish --dry-run --access public
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish
+
+      - name: Publish package
+        run: npm publish --access public
+        if: github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && inputs.publish)
