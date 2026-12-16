@@ -1,16 +1,22 @@
-# Dependency directories
+# Dependencies
 node_modules/
-
-# Typescript
-tsconfig.json
 
 # Source files
 src/
-
-# Test files
 tests/
+tools/
+
+# Typescript configuration
+tsconfig.json
+
+# Test configuration
 jest.config.js
 
 # Github
 .github/
 .gitignore
+
+# Development files
+*.log
+.env
+.env.*

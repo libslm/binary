@@ -1,8 +1,17 @@
-# Dependency directories
+# Dependencies
 node_modules/
 
-# Build directories
+# Build output
 dist/
 
-# package-lock.json
-package-lock.json
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
