@@ -1,4 +1,4 @@
-import { byte, bit } from "../src/index.js";
+import { byte, bit } from "../../src/index.ts";
 
 describe("bit position validation", () => {
     test("accepts the first and last valid byte positions", () => {

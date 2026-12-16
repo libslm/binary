@@ -1,4 +1,4 @@
-import { bit, nibble, byte, word, dword } from "../src/index.js";
+import { bit, nibble, byte, word, dword } from "../../src/index.ts";
 
 describe("signed and unsigned conversions", () => {
     test("bit", () => {

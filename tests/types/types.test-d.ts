@@ -1,4 +1,4 @@
-import { byte, word, dword } from "../src/index.js";
+import { byte, word, dword } from "../../src/index.ts";
 
 // Valid positions
 byte.get(byte(1), 7);

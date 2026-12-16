@@ -1,4 +1,4 @@
-import { dword } from '../src/index';
+import { dword } from '../../src/index.ts';
 
 describe('Dword boundaries', () => {
     test('preserves 0x80000000 as unsigned', () => {

@@ -1,4 +1,4 @@
-import { bit, nibble, byte, word, dword } from "../src/index.js";
+import { bit, nibble, byte, word, dword } from "../../src/index.ts";
 
 describe.each([
     { name: "bit",    width: 1,  max: 0x1,        create: bit },

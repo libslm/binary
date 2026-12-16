@@ -1,4 +1,4 @@
-import { byte, dword } from "../src/index.js";
+import { byte, dword } from "../../src/index.ts";
 
 describe("byte rotations", () => {
     test("rotates left", () => {

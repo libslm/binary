@@ -1,4 +1,4 @@
-import { byte, dword } from "../src/index.js";
+import { byte, dword } from "../../src/index.ts";
 
 describe("byte bitwise operations", () => {
     test("get reads a bit, least-significant bit first", () => {
