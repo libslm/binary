@@ -1,5 +1,5 @@
-import { normalize } from "./normalize.js";
-import { validatePosition, validateCount } from "./validate.js";
+import { normalize } from "./normalize";
+import { validatePosition, validateCount } from "./validate";
 
 /**
  * Reads the bit at the specified position.

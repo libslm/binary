@@ -1,5 +1,5 @@
-import { normalize } from "./normalize.js";
-import { validatePartCount, validatePartWidth } from "./validate.js";
+import { normalize } from "./normalize";
+import { validatePartCount, validatePartWidth } from "./validate";
 
 /**
  * Packs smaller values into a single fixed-width binary value.

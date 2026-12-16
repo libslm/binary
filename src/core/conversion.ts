@@ -1,5 +1,5 @@
-import { normalize } from "./normalize.js";
-import { validateByteArray, validateByteWidth, validateInteger } from "./validate.js";
+import { normalize } from "./normalize";
+import { validateByteArray, validateByteWidth, validateInteger } from "./validate";
 
 /**
  * Specifies the byte order used when converting between numeric values and byte sequences.

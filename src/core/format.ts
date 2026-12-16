@@ -1,4 +1,4 @@
-import { normalize } from "./normalize.js";
+import { normalize } from "./normalize";
 
 /**
  * Options for formatting a binary value as a string.

@@ -1,11 +1,11 @@
-import type { Binary, BinaryIndex } from "./index.js";
-import { normalize } from "./core/normalize.js";
-import { get, set, clear, toggle, not, and, or, xor, rotateLeft, rotateRight } from "./core/bitwise.js";
-import type { Endianness } from "./core/conversion.js";
-import { fromBytes, toBytes, toSigned, toUnsigned } from "./core/conversion.js";
-import { pack, unpack } from "./core/packing.js";
-import type { FormatOptions } from "./core/format.js";
-import { toBinaryString, toHexString } from "./core/format.js";
+import type { Binary, BinaryIndex } from "./index";
+import { normalize } from "./core/normalize";
+import { get, set, clear, toggle, not, and, or, xor, rotateLeft, rotateRight } from "./core/bitwise";
+import type { Endianness } from "./core/conversion";
+import { fromBytes, toBytes, toSigned, toUnsigned } from "./core/conversion";
+import { pack, unpack } from "./core/packing";
+import type { FormatOptions } from "./core/format";
+import { toBinaryString, toHexString } from "./core/format";
 
 //##################################################################################################################
 //#
