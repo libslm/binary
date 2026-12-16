@@ -1,5 +1,5 @@
 name: Publish
-run-name: Publish @libslm/binary
+run-name: Publish @libslm/binary - ${{ github.event_name == 'workflow_dispatch' && (inputs.publish && 'Manual Publish' || 'Dry Run') || github.event.release.tag_name }}
 
 on:
   release:
